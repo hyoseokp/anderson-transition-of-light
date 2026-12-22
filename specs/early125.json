@@ -1,0 +1,139 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 1000,
+    "map_downsample": 2,
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       0.994,
+       0.003
+      ],
+      [
+       1.006,
+       0.003
+      ],
+      [
+       0.994,
+       0.0015
+      ],
+      [
+       1.006,
+       0.0015
+      ],
+      [
+       1.005,
+       0.006
+      ]
+     ],
+     "decades": 5,
+     "downsample": 10,
+     "keep": [
+      -50,
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240,
+      250,
+      260,
+      270,
+      280,
+      290,
+      300
+     ],
+     "pitch": 0.25,
+     "times": [
+      [
+       -100,
+       301,
+       10
+      ]
+     ]
+    }
+   },
+   "family": "LE125",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/early125/geom",
+   "id": "LE125-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    2
+   ],
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  }
+ ],
+ "count": 1,
+ "grid": {
+  "band": [
+   0.989,
+   1.023
+  ],
+  "bins": 35,
+  "cycles": 400,
+  "device": "cuda",
+  "gap": 2,
+  "pml": 48,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "seed": 26121961,
+ "sizes": [
+  8
+ ],
+ "width": 8
+}

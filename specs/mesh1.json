@@ -1,0 +1,78 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "family": "DR150",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mesh1/geom",
+   "id": "DR150",
+   "lattice": "diamond",
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.015
+  },
+  {
+   "a": 0.5,
+   "family": "DR200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mesh1/geom",
+   "id": "DR200",
+   "lattice": "diamond",
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  },
+  {
+   "a": 0.5,
+   "family": "DR300",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mesh1/geom",
+   "id": "DR300",
+   "lattice": "diamond",
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.03
+  }
+ ],
+ "count": 5,
+ "grid": {
+  "band": [
+   0.88,
+   1.24
+  ],
+  "bins": 361,
+  "cycles": {
+   "4": 3000,
+   "6": 4000,
+   "8": 5400
+  },
+  "device": "cuda",
+  "monitor_downsample": 4,
+  "pml": 34,
+  "ppw": 56,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "lateral": 1,
+ "seed": 26121961,
+ "sizes": [
+  4,
+  6,
+  8
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "dipole": {
+    "at_um": [
+     [
+      0.3625,
+      0.475,
+      0.2
+     ]
+    ],
+    "block": 1000,
+    "map_downsample": 2,
+    "map_x": [
+     0.989,
+     0.99,
+     0.991,
+     0.992,
+     0.993,
+     0.994,
+     0.995,
+     0.996,
+     0.997,
+     0.998,
+     0.999,
+     1.0,
+     1.001,
+     1.002,
+     1.003,
+     1.004,
+     1.005,
+     1.006,
+     1.007,
+     1.008,
+     1.009,
+     1.01,
+     1.011,
+     1.012,
+     1.013,
+     1.014,
+     1.015,
+     1.016,
+     1.017,
+     1.018,
+     1.019,
+     1.02,
+     1.021,
+     1.022,
+     1.023
+    ],
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       0.9905,
+       0.0007
+      ],
+      [
+       1.006,
+       0.001
+      ],
+      [
+       1.0215,
+       0.0007
+      ]
+     ],
+     "decades": 6,
+     "downsample": 8,
+     "keep": [
+      0,
+      500,
+      1000,
+      2000,
+      4000,
+      6000,
+      9000
+     ],
+     "lines": 4,
+     "pictures": [
+      0,
+      1,
+      2
+     ],
+     "pitch": 0.2,
+     "times": [
+      [
+       -400,
+       2000,
+       100
+      ],
+      [
+       2000,
+       9501,
+       250
+      ]
+     ]
+    }
+   },
+   "family": "CK20",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/ctl2/geom",
+   "id": "CK20-D0",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    0
+   ],
+   "sample": 0,
+   "seed_as": "DJ",
+   "vacancy": 0.02,
+   "vacancy_within": {
+    "centre_a": [
+     0.8,
+     1.75,
+     0.8
+    ],
+    "radius_a": 2.0
+   }
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "at_um": [
+     [
+      0.3625,
+      0.475,
+      0.2
+     ]
+    ],
+    "block": 1000,
+    "map_downsample": 2,
+    "map_x": [
+     0.989,
+     0.99,
+     0.991,
+     0.992,
+     0.993,
+     0.994,
+     0.995,
+     0.996,
+     0.997,
+     0.998,
+     0.999,
+     1.0,
+     1.001,
+     1.002,
+     1.003,
+     1.004,
+     1.005,
+     1.006,
+     1.007,
+     1.008,
+     1.009,
+     1.01,
+     1.011,
+     1.012,
+     1.013,
+     1.014,
+     1.015,
+     1.016,
+     1.017,
+     1.018,
+     1.019,
+     1.02,
+     1.021,
+     1.022,
+     1.023
+    ],
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       0.9905,
+       0.0007
+      ],
+      [
+       1.006,
+       0.001
+      ],
+      [
+       1.0215,
+       0.0007
+      ]
+     ],
+     "decades": 6,
+     "downsample": 8,
+     "keep": [
+      0,
+      500,
+      1000,
+      2000,
+      4000,
+      6000,
+      9000
+     ],
+     "lines": 4,
+     "pictures": [
+      0,
+      1,
+      2
+     ],
+     "pitch": 0.2,
+     "times": [
+      [
+       -400,
+       2000,
+       100
+      ],
+      [
+       2000,
+       9501,
+       250
+      ]
+     ]
+    }
+   },
+   "family": "CK30",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/ctl2/geom",
+   "id": "CK30-D0",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    0
+   ],
+   "sample": 0,
+   "seed_as": "DJ",
+   "vacancy": 0.02,
+   "vacancy_within": {
+    "centre_a": [
+     0.8,
+     1.75,
+     0.8
+    ],
+    "radius_a": 3.0
+   }
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "at_um": [
+     [
+      0.3625,
+      0.475,
+      0.2
+     ]
+    ],
+    "block": 1000,
+    "map_downsample": 2,
+    "map_x": [
+     0.989,
+     0.99,
+     0.991,
+     0.992,
+     0.993,
+     0.994,
+     0.995,
+     0.996,
+     0.997,
+     0.998,
+     0.999,
+     1.0,
+     1.001,
+     1.002,
+     1.003,
+     1.004,
+     1.005,
+     1.006,
+     1.007,
+     1.008,
+     1.009,
+     1.01,
+     1.011,
+     1.012,
+     1.013,
+     1.014,
+     1.015,
+     1.016,
+     1.017,
+     1.018,
+     1.019,
+     1.02,
+     1.021,
+     1.022,
+     1.023
+    ],
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       0.9905,
+       0.0007
+      ],
+      [
+       1.006,
+       0.001
+      ],
+      [
+       1.0215,
+       0.0007
+      ]
+     ],
+     "decades": 6,
+     "downsample": 8,
+     "keep": [
+      0,
+      500,
+      1000,
+      2000,
+      4000,
+      6000,
+      9000
+     ],
+     "lines": 4,
+     "pictures": [
+      0,
+      1,
+      2
+     ],
+     "pitch": 0.2,
+     "times": [
+      [
+       -400,
+       2000,
+       100
+      ],
+      [
+       2000,
+       9501,
+       250
+      ]
+     ]
+    }
+   },
+   "family": "CK45",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/ctl2/geom",
+   "id": "CK45-D0",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    0
+   ],
+   "sample": 0,
+   "seed_as": "DJ",
+   "vacancy": 0.02,
+   "vacancy_within": {
+    "centre_a": [
+     0.8,
+     1.75,
+     0.8
+    ],
+    "radius_a": 4.5
+   }
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "at_um": [
+     [
+      0.3625,
+      0.475,
+      0.2
+     ]
+    ],
+    "block": 1000,
+    "map_downsample": 2,
+    "map_x": [
+     0.989,
+     0.99,
+     0.991,
+     0.992,
+     0.993,
+     0.994,
+     0.995,
+     0.996,
+     0.997,
+     0.998,
+     0.999,
+     1.0,
+     1.001,
+     1.002,
+     1.003,
+     1.004,
+     1.005,
+     1.006,
+     1.007,
+     1.008,
+     1.009,
+     1.01,
+     1.011,
+     1.012,
+     1.013,
+     1.014,
+     1.015,
+     1.016,
+     1.017,
+     1.018,
+     1.019,
+     1.02,
+     1.021,
+     1.022,
+     1.023
+    ],
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       0.9905,
+       0.0007
+      ],
+      [
+       1.006,
+       0.001
+      ],
+      [
+       1.0215,
+       0.0007
+      ]
+     ],
+     "decades": 6,
+     "downsample": 8,
+     "keep": [
+      0,
+      500,
+      1000,
+      2000,
+      4000,
+      6000,
+      9000
+     ],
+     "lines": 4,
+     "pictures": [
+      0,
+      1,
+      2
+     ],
+     "pitch": 0.2,
+     "times": [
+      [
+       -400,
+       2000,
+       100
+      ],
+      [
+       2000,
+       9501,
+       250
+      ]
+     ]
+    }
+   },
+   "family": "CK60",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/ctl2/geom",
+   "id": "CK60-D0",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    0
+   ],
+   "sample": 0,
+   "seed_as": "DJ",
+   "vacancy": 0.02,
+   "vacancy_within": {
+    "centre_a": [
+     0.8,
+     1.75,
+     0.8
+    ],
+    "radius_a": 6.0
+   }
+  }
+ ],
+ "count": 1,
+ "grid": {
+  "band": [
+   0.989,
+   1.023
+  ],
+  "bins": 35,
+  "cycles": 10000,
+  "device": "cuda",
+  "gap": 2,
+  "pml": 48,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "seed": 26121961,
+ "sizes": [
+  8
+ ],
+ "width": 8
+}

@@ -1,0 +1,40 @@
+{
+ "base": "base.json",
+ "kind": "spec",
+ "seed": 7,
+ "sizes": [
+  1
+ ],
+ "count": 1,
+ "width": 1,
+ "grid": {
+  "band": [
+   0.95,
+   1.05
+  ],
+  "bins": 5,
+  "ppw": 16,
+  "cycles": 12,
+  "pml": 8,
+  "device": "cpu",
+  "precision": "float64"
+ },
+ "cases": [
+  {
+   "id": "V",
+   "generator": "network4",
+   "lattice": "diamond",
+   "a": 0.5,
+   "n": 3.6,
+   "fill": 0.28,
+   "vacancy": 0.05,
+   "seed_as": "V",
+   "lattice_offset": [
+    0,
+    0,
+    0
+   ],
+   "geometry": "structures/example_cpu/geom"
+  }
+ ]
+}

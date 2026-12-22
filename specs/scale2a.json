@@ -1,0 +1,134 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "family": "DR150",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/scale2a/geom",
+   "id": "DR150",
+   "lattice": "diamond",
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.015
+  },
+  {
+   "a": 0.5,
+   "check": "time",
+   "count": 1,
+   "family": "DR150",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/scale2a/geom",
+   "grid": {
+    "cycles": {
+     "12": 16000
+    }
+   },
+   "id": "DR150-time",
+   "lattice": "diamond",
+   "n": 3.6,
+   "of": "DR150",
+   "seed_as": "DJ",
+   "vacancy": 0.015
+  },
+  {
+   "a": 0.5,
+   "family": "DR175",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/scale2a/geom",
+   "id": "DR175",
+   "lattice": "diamond",
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.0175
+  },
+  {
+   "a": 0.5,
+   "check": "time",
+   "count": 1,
+   "family": "DR175",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/scale2a/geom",
+   "grid": {
+    "cycles": {
+     "12": 16000
+    }
+   },
+   "id": "DR175-time",
+   "lattice": "diamond",
+   "n": 3.6,
+   "of": "DR175",
+   "seed_as": "DJ",
+   "vacancy": 0.0175
+  },
+  {
+   "a": 0.5,
+   "family": "DR200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/scale2a/geom",
+   "id": "DR200",
+   "lattice": "diamond",
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  },
+  {
+   "a": 0.5,
+   "check": "time",
+   "count": 1,
+   "family": "DR200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/scale2a/geom",
+   "grid": {
+    "cycles": {
+     "12": 16000
+    }
+   },
+   "id": "DR200-time",
+   "lattice": "diamond",
+   "n": 3.6,
+   "of": "DR200",
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  }
+ ],
+ "count": 20,
+ "grid": {
+  "band": [
+   0.88,
+   1.24
+  ],
+  "bins": 361,
+  "cycles": {
+   "12": 8000
+  },
+  "device": "cuda",
+  "monitor_downsample": 4,
+  "pml": 24,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "lateral": 1,
+ "seed": 26121961,
+ "sizes": [
+  12
+ ]
+}

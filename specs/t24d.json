@@ -1,0 +1,64 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "family": "DT100",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/t24d/geom",
+   "id": "DT100",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.01
+  }
+ ],
+ "count": 12,
+ "grid": {
+  "band": [
+   0.88,
+   1.24
+  ],
+  "bins": 361,
+  "cycles": {
+   "12": 45000
+  },
+  "device": "cuda",
+  "gap": 2,
+  "monitor_downsample": 4,
+  "pml": 48,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "timeres": {
+   "centers": [
+    1.006
+   ],
+   "downsample": 4,
+   "floor": 1e-07,
+   "width": 0.0015
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "lateral": 1,
+ "seed": 26121961,
+ "sizes": [
+  12
+ ]
+}

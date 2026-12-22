@@ -1,0 +1,333 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 200,
+    "depth": 0.25,
+    "map_downsample": 2,
+    "map_x": [
+     0.997,
+     1.002,
+     1.006,
+     1.009,
+     1.016
+    ],
+    "per_sample": 8,
+    "plane_every": 4,
+    "ring_step": 0.002
+   },
+   "family": "MD075",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode1/geom",
+   "id": "MD075-D0",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 0,
+   "seed_as": "DJ",
+   "vacancy": 0.0075
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 200,
+    "depth": 0.25,
+    "map_downsample": 2,
+    "map_x": [
+     0.997,
+     1.002,
+     1.006,
+     1.009,
+     1.016
+    ],
+    "per_sample": 8,
+    "plane_every": 4,
+    "ring_step": 0.002
+   },
+   "family": "MD075",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode1/geom",
+   "id": "MD075-D1",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 1,
+   "seed_as": "DJ",
+   "vacancy": 0.0075
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 200,
+    "depth": 0.25,
+    "map_downsample": 2,
+    "map_x": [
+     0.997,
+     1.002,
+     1.006,
+     1.009,
+     1.016
+    ],
+    "per_sample": 8,
+    "plane_every": 4,
+    "ring_step": 0.002
+   },
+   "family": "MD075",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode1/geom",
+   "id": "MD075-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0075
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 200,
+    "depth": 0.25,
+    "map_downsample": 2,
+    "map_x": [
+     0.997,
+     1.002,
+     1.006,
+     1.009,
+     1.016
+    ],
+    "per_sample": 8,
+    "plane_every": 4,
+    "ring_step": 0.002
+   },
+   "family": "MD125",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode1/geom",
+   "id": "MD125-D0",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 0,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 200,
+    "depth": 0.25,
+    "map_downsample": 2,
+    "map_x": [
+     0.997,
+     1.002,
+     1.006,
+     1.009,
+     1.016
+    ],
+    "per_sample": 8,
+    "plane_every": 4,
+    "ring_step": 0.002
+   },
+   "family": "MD125",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode1/geom",
+   "id": "MD125-D1",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 1,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 200,
+    "depth": 0.25,
+    "map_downsample": 2,
+    "map_x": [
+     0.997,
+     1.002,
+     1.006,
+     1.009,
+     1.016
+    ],
+    "per_sample": 8,
+    "plane_every": 4,
+    "ring_step": 0.002
+   },
+   "family": "MD125",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode1/geom",
+   "id": "MD125-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 200,
+    "depth": 0.25,
+    "map_downsample": 2,
+    "map_x": [
+     0.997,
+     1.002,
+     1.006,
+     1.009,
+     1.016
+    ],
+    "per_sample": 8,
+    "plane_every": 4,
+    "ring_step": 0.002
+   },
+   "family": "MD200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode1/geom",
+   "id": "MD200-D0",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 0,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 200,
+    "depth": 0.25,
+    "map_downsample": 2,
+    "map_x": [
+     0.997,
+     1.002,
+     1.006,
+     1.009,
+     1.016
+    ],
+    "per_sample": 8,
+    "plane_every": 4,
+    "ring_step": 0.002
+   },
+   "family": "MD200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode1/geom",
+   "id": "MD200-D1",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 1,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 200,
+    "depth": 0.25,
+    "map_downsample": 2,
+    "map_x": [
+     0.997,
+     1.002,
+     1.006,
+     1.009,
+     1.016
+    ],
+    "per_sample": 8,
+    "plane_every": 4,
+    "ring_step": 0.002
+   },
+   "family": "MD200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode1/geom",
+   "id": "MD200-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  }
+ ],
+ "count": 8,
+ "grid": {
+  "band": [
+   0.98,
+   1.036
+  ],
+  "bins": 225,
+  "cycles": 8000,
+  "device": "cuda",
+  "gap": 2,
+  "pml": 48,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "seed": 26121961,
+ "sizes": [
+  8
+ ],
+ "width": 8
+}

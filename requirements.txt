@@ -1,0 +1,6 @@
+numpy>=1.24,<3
+scipy
+torch
+torchfdtd==1.8.2
+matplotlib
+pyvista  # only to render Fig. 1(a) and Fig. 4(a) again

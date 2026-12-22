@@ -1,0 +1,352 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "dipole": {
+    "movie": {
+     "bands": [
+      [
+       0.9905,
+       0.0007
+      ],
+      [
+       0.994,
+       0.0007
+      ],
+      [
+       0.997,
+       0.0007
+      ],
+      [
+       1.006,
+       0.001
+      ],
+      [
+       1.015,
+       0.0007
+      ],
+      [
+       1.018,
+       0.0007
+      ],
+      [
+       1.0215,
+       0.0007
+      ],
+      [
+       1.09,
+       0.0007
+      ]
+     ],
+     "decades": 10,
+     "downsample": 4,
+     "fast": [
+      0,
+      1,
+      0.5
+     ],
+     "margin": 0.9,
+     "point": true,
+     "site": "vacancy",
+     "times": [
+      [
+       -400,
+       2000,
+       50
+      ],
+      [
+       2000,
+       19001,
+       250
+      ]
+     ]
+    },
+    "per_sample": 2
+   },
+   "family": "MT200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode3a/geom",
+   "id": "MT200-D0",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 0,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "movie": {
+     "bands": [
+      [
+       0.9905,
+       0.0007
+      ],
+      [
+       0.994,
+       0.0007
+      ],
+      [
+       0.997,
+       0.0007
+      ],
+      [
+       1.006,
+       0.001
+      ],
+      [
+       1.015,
+       0.0007
+      ],
+      [
+       1.018,
+       0.0007
+      ],
+      [
+       1.0215,
+       0.0007
+      ],
+      [
+       1.09,
+       0.0007
+      ]
+     ],
+     "decades": 10,
+     "downsample": 4,
+     "fast": [
+      0,
+      1,
+      0.5
+     ],
+     "margin": 0.9,
+     "point": true,
+     "site": "vacancy",
+     "times": [
+      [
+       -400,
+       2000,
+       50
+      ],
+      [
+       2000,
+       19001,
+       250
+      ]
+     ]
+    },
+    "per_sample": 2
+   },
+   "family": "MT200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode3a/geom",
+   "id": "MT200-D1",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 1,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "movie": {
+     "bands": [
+      [
+       0.9905,
+       0.0007
+      ],
+      [
+       0.994,
+       0.0007
+      ],
+      [
+       0.997,
+       0.0007
+      ],
+      [
+       1.006,
+       0.001
+      ],
+      [
+       1.015,
+       0.0007
+      ],
+      [
+       1.018,
+       0.0007
+      ],
+      [
+       1.0215,
+       0.0007
+      ],
+      [
+       1.09,
+       0.0007
+      ]
+     ],
+     "decades": 10,
+     "downsample": 4,
+     "fast": [
+      0,
+      1,
+      0.5
+     ],
+     "margin": 0.9,
+     "point": true,
+     "site": "vacancy",
+     "times": [
+      [
+       -400,
+       2000,
+       50
+      ],
+      [
+       2000,
+       19001,
+       250
+      ]
+     ]
+    },
+    "per_sample": 2
+   },
+   "family": "MT200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode3a/geom",
+   "id": "MT200-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "movie": {
+     "bands": [
+      [
+       0.9905,
+       0.0007
+      ],
+      [
+       0.994,
+       0.0007
+      ],
+      [
+       0.997,
+       0.0007
+      ],
+      [
+       1.006,
+       0.001
+      ],
+      [
+       1.015,
+       0.0007
+      ],
+      [
+       1.018,
+       0.0007
+      ],
+      [
+       1.0215,
+       0.0007
+      ],
+      [
+       1.09,
+       0.0007
+      ]
+     ],
+     "decades": 10,
+     "downsample": 4,
+     "fast": [
+      0,
+      1,
+      0.5
+     ],
+     "margin": 0.9,
+     "point": true,
+     "site": "vacancy",
+     "times": [
+      [
+       -400,
+       2000,
+       50
+      ],
+      [
+       2000,
+       19001,
+       250
+      ]
+     ]
+    },
+    "per_sample": 2
+   },
+   "family": "MT200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/mode3a/geom",
+   "id": "MT200-D3",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "sample": 3,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  }
+ ],
+ "count": 2,
+ "grid": {
+  "band": [
+   0.989,
+   1.023
+  ],
+  "bins": 35,
+  "cycles": 20000,
+  "device": "cuda",
+  "gap": 2,
+  "pml": 48,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "seed": 26121961,
+ "sizes": [
+  12
+ ],
+ "width": 12
+}

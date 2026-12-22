@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If you use this code or these data, please cite the article and this archive.
+type: software
+title: "Three-dimensional Anderson transition of light in a doped photonic crystal: code and figure data"
+authors:
+  - family-names: Park
+    given-names: Hyoseok
+    affiliation: Department of Physics, Chungnam National University
+  - family-names: Park
+    given-names: Yeonsang
+    affiliation: Department of Physics, Chungnam National University
+version: 1.1.0
+date-released: 2026-12-23
+doi: 10.5281/zenodo.25532920
+repository-code: https://github.com/hyoseokp/anderson-transition-of-light
+license: MIT
+references:
+  - type: unpublished
+    title: "Three-dimensional Anderson transition of light in a doped photonic crystal"
+    authors:
+      - family-names: Park
+        given-names: Hyoseok
+      - family-names: Park
+        given-names: Yeonsang
+    year: 2026
+    notes: Manuscript

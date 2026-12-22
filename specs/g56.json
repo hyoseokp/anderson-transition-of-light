@@ -1,0 +1,164 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "family": "DG075",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/g56/geom",
+   "grid": {
+    "cycles": {
+     "4": 5000,
+     "6": 9500
+    }
+   },
+   "id": "DG075",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.0075
+  },
+  {
+   "a": 0.5,
+   "family": "DG100",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/g56/geom",
+   "grid": {
+    "cycles": {
+     "4": 4500,
+     "6": 8000
+    }
+   },
+   "id": "DG100",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.01
+  },
+  {
+   "a": 0.5,
+   "family": "DG125",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/g56/geom",
+   "grid": {
+    "cycles": {
+     "4": 4000,
+     "6": 7000
+    }
+   },
+   "id": "DG125",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "family": "DG150",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/g56/geom",
+   "grid": {
+    "cycles": {
+     "4": 3000,
+     "6": 6000
+    }
+   },
+   "id": "DG150",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.015
+  },
+  {
+   "a": 0.5,
+   "family": "DG200",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/g56/geom",
+   "grid": {
+    "cycles": {
+     "4": 3000,
+     "6": 6000
+    }
+   },
+   "id": "DG200",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.02
+  }
+ ],
+ "count": 20,
+ "grid": {
+  "band": [
+   0.8802,
+   1.2402
+  ],
+  "bins": 361,
+  "cycles": {
+   "4": 3000,
+   "6": 6000
+  },
+  "device": "cuda",
+  "gap": 2,
+  "monitor_downsample": 4,
+  "pml": 50,
+  "ppw": 56,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "timeres": {
+   "centers": [
+    1.0252
+   ],
+   "downsample": 4,
+   "floor": 1e-07,
+   "width": 0.0015
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "lateral": 1,
+ "seed": 26121961,
+ "sizes": [
+  4,
+  6
+ ]
+}

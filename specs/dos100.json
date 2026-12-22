@@ -1,0 +1,122 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 100,
+    "depth": 0.125,
+    "map_downsample": 4,
+    "per_sample": 4,
+    "plane_every": 8,
+    "ring_step": 0.01
+   },
+   "family": "DR1",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/dos100/geom",
+   "id": "DR1-D0",
+   "lattice": "diamond",
+   "n": 3.6,
+   "sample": 0,
+   "seed_as": "DJ",
+   "vacancy": 0.01
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 100,
+    "depth": 0.125,
+    "map_downsample": 4,
+    "per_sample": 4,
+    "plane_every": 8,
+    "ring_step": 0.01
+   },
+   "family": "DR1",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/dos100/geom",
+   "id": "DR1-D1",
+   "lattice": "diamond",
+   "n": 3.6,
+   "sample": 1,
+   "seed_as": "DJ",
+   "vacancy": 0.01
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 100,
+    "depth": 0.125,
+    "map_downsample": 4,
+    "per_sample": 4,
+    "plane_every": 8,
+    "ring_step": 0.01
+   },
+   "family": "DR1",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/dos100/geom",
+   "id": "DR1-D2",
+   "lattice": "diamond",
+   "n": 3.6,
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.01
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 100,
+    "depth": 0.125,
+    "map_downsample": 4,
+    "per_sample": 4,
+    "plane_every": 8,
+    "ring_step": 0.01
+   },
+   "family": "DR1",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/dos100/geom",
+   "id": "DR1-D3",
+   "lattice": "diamond",
+   "n": 3.6,
+   "sample": 3,
+   "seed_as": "DJ",
+   "vacancy": 0.01
+  }
+ ],
+ "count": 4,
+ "grid": {
+  "band": [
+   0.75,
+   1.4
+  ],
+  "bins": 651,
+  "cycles": {
+   "8": 4000
+  },
+  "device": "cuda",
+  "monitor_downsample": 4,
+  "pml": 24,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "seed": 26121951,
+ "sizes": [
+  8
+ ],
+ "width": 9
+}

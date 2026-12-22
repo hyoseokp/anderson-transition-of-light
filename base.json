@@ -1,0 +1,14 @@
+{
+ "backend": "torchfdtd",
+ "case": "none",
+ "device": "cuda",
+ "bins": 13,
+ "band": [
+  0.88,
+  1.12
+ ],
+ "ppw": 48,
+ "cycles": 1000,
+ "pml": 12,
+ "precision": "float32"
+}

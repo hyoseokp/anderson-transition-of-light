@@ -1,0 +1,105 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "family": "DP40",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/perfect/geom",
+   "id": "DP40",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ"
+  },
+  {
+   "a": 0.5,
+   "family": "DP56",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/perfect/geom",
+   "grid": {
+    "pml": 34,
+    "ppw": 56
+   },
+   "id": "DP56",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ"
+  },
+  {
+   "a": 0.5,
+   "family": "DP80",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/perfect/geom",
+   "grid": {
+    "pml": 48,
+    "ppw": 80
+   },
+   "id": "DP80",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "sizes": [
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "count": 1,
+ "grid": {
+  "band": [
+   0.88,
+   1.24
+  ],
+  "bins": 361,
+  "cycles": {
+   "1": 1000,
+   "2": 1000,
+   "3": 1500,
+   "4": 2000
+  },
+  "device": "cuda",
+  "monitor_downsample": 4,
+  "pml": 24,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "lateral": 1,
+ "seed": 26121961,
+ "sizes": [
+  1,
+  2,
+  3,
+  4
+ ]
+}

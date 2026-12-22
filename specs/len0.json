@@ -1,0 +1,129 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "count": 1,
+   "family": "PX075g2",
+   "fill": 0.28,
+   "first": 0,
+   "generator": "network4",
+   "geometry": "structures/len0/geom",
+   "id": "PX075g2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.0075
+  },
+  {
+   "a": 0.5,
+   "count": 1,
+   "family": "PX100g1",
+   "fill": 0.28,
+   "first": 10,
+   "generator": "network4",
+   "geometry": "structures/len0/geom",
+   "grid": {
+    "gap": 1
+   },
+   "id": "PX100g1",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.01
+  },
+  {
+   "a": 0.5,
+   "count": 1,
+   "family": "PX100g2",
+   "fill": 0.28,
+   "first": 10,
+   "generator": "network4",
+   "geometry": "structures/len0/geom",
+   "id": "PX100g2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.01
+  },
+  {
+   "a": 0.5,
+   "count": 1,
+   "family": "PX100g3",
+   "fill": 0.28,
+   "first": 10,
+   "generator": "network4",
+   "geometry": "structures/len0/geom",
+   "grid": {
+    "gap": 3
+   },
+   "id": "PX100g3",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "seed_as": "DJ",
+   "vacancy": 0.01
+  }
+ ],
+ "count": 1,
+ "grid": {
+  "band": [
+   0.88,
+   1.24
+  ],
+  "bins": 361,
+  "cycles": {
+   "8": 30000
+  },
+  "device": "cuda",
+  "gap": 2,
+  "monitor_downsample": 4,
+  "pml": 48,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "timeres": {
+   "centers": [
+    1.006
+   ],
+   "downsample": 4,
+   "floor": 1e-07,
+   "width": 0.0015
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "lateral": 1,
+ "seed": 26121961,
+ "sizes": [
+  8
+ ]
+}

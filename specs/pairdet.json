@@ -1,0 +1,502 @@
+{
+ "base": "base.json",
+ "cases": [
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 1000,
+    "map_downsample": 2,
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       1.0145,
+       0.003
+      ]
+     ],
+     "decades": 5,
+     "downsample": 10,
+     "keep": [
+      1000,
+      4000,
+      8000
+     ],
+     "lines": 8,
+     "pictures": [
+      0
+     ],
+     "pitch": 0.25,
+     "times": [
+      [
+       -400,
+       8001,
+       100
+      ]
+     ]
+    }
+   },
+   "family": "PR0",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/pairdet/geom",
+   "id": "PR0-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    2
+   ],
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 1000,
+    "map_downsample": 2,
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       1.0145,
+       0.003
+      ]
+     ],
+     "decades": 5,
+     "downsample": 10,
+     "keep": [
+      1000,
+      4000,
+      8000
+     ],
+     "lines": 8,
+     "pictures": [
+      0
+     ],
+     "pitch": 0.25,
+     "times": [
+      [
+       -400,
+       8001,
+       100
+      ]
+     ]
+    }
+   },
+   "family": "PA1",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/pairdet/geom",
+   "id": "PA1-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    2
+   ],
+   "refill": [
+    {
+     "f": 0.0044,
+     "mid": [
+      -0.1875,
+      -0.5625,
+      0.1875
+     ]
+    }
+   ],
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 1000,
+    "map_downsample": 2,
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       1.0145,
+       0.003
+      ]
+     ],
+     "decades": 5,
+     "downsample": 10,
+     "keep": [
+      1000,
+      4000,
+      8000
+     ],
+     "lines": 8,
+     "pictures": [
+      0
+     ],
+     "pitch": 0.25,
+     "times": [
+      [
+       -400,
+       8001,
+       100
+      ]
+     ]
+    }
+   },
+   "family": "PA2",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/pairdet/geom",
+   "id": "PA2-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    2
+   ],
+   "refill": [
+    {
+     "f": 0.0087,
+     "mid": [
+      -0.1875,
+      -0.5625,
+      0.1875
+     ]
+    }
+   ],
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 1000,
+    "map_downsample": 2,
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       1.0145,
+       0.003
+      ]
+     ],
+     "decades": 5,
+     "downsample": 10,
+     "keep": [
+      1000,
+      4000,
+      8000
+     ],
+     "lines": 8,
+     "pictures": [
+      0
+     ],
+     "pitch": 0.25,
+     "times": [
+      [
+       -400,
+       8001,
+       100
+      ]
+     ]
+    }
+   },
+   "family": "PA3",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/pairdet/geom",
+   "id": "PA3-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    2
+   ],
+   "refill": [
+    {
+     "f": 0.017,
+     "mid": [
+      -0.1875,
+      -0.5625,
+      0.1875
+     ]
+    }
+   ],
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 1000,
+    "map_downsample": 2,
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       1.0145,
+       0.003
+      ]
+     ],
+     "decades": 5,
+     "downsample": 10,
+     "keep": [
+      1000,
+      4000,
+      8000
+     ],
+     "lines": 8,
+     "pictures": [
+      0
+     ],
+     "pitch": 0.25,
+     "times": [
+      [
+       -400,
+       8001,
+       100
+      ]
+     ]
+    }
+   },
+   "family": "PA4",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/pairdet/geom",
+   "id": "PA4-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    2
+   ],
+   "refill": [
+    {
+     "f": 0.035,
+     "mid": [
+      -0.1875,
+      -0.5625,
+      0.1875
+     ]
+    }
+   ],
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 1000,
+    "map_downsample": 2,
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       1.0145,
+       0.003
+      ]
+     ],
+     "decades": 5,
+     "downsample": 10,
+     "keep": [
+      1000,
+      4000,
+      8000
+     ],
+     "lines": 8,
+     "pictures": [
+      0
+     ],
+     "pitch": 0.25,
+     "times": [
+      [
+       -400,
+       8001,
+       100
+      ]
+     ]
+    }
+   },
+   "family": "PB1",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/pairdet/geom",
+   "id": "PB1-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    2
+   ],
+   "refill": [
+    {
+     "f": 0.0067,
+     "mid": [
+      0.3125,
+      -2.1875,
+      0.5625
+     ]
+    }
+   ],
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  },
+  {
+   "a": 0.5,
+   "dipole": {
+    "block": 1000,
+    "map_downsample": 2,
+    "per_sample": 1,
+    "plane_every": 1,
+    "ring_step": 0.004,
+    "site": "vacancy",
+    "taper_end": 0.3,
+    "trace_every": 5,
+    "volume": {
+     "bands": [
+      [
+       1.0145,
+       0.003
+      ]
+     ],
+     "decades": 5,
+     "downsample": 10,
+     "keep": [
+      1000,
+      4000,
+      8000
+     ],
+     "lines": 8,
+     "pictures": [
+      0
+     ],
+     "pitch": 0.25,
+     "times": [
+      [
+       -400,
+       8001,
+       100
+      ]
+     ]
+    }
+   },
+   "family": "PB2",
+   "fill": 0.28,
+   "generator": "network4",
+   "geometry": "structures/pairdet/geom",
+   "id": "PB2-D2",
+   "lattice": "diamond",
+   "lattice_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n": 3.6,
+   "only_samples": [
+    2
+   ],
+   "refill": [
+    {
+     "f": 0.021,
+     "mid": [
+      0.3125,
+      -2.1875,
+      0.5625
+     ]
+    }
+   ],
+   "sample": 2,
+   "seed_as": "DJ",
+   "vacancy": 0.0125
+  }
+ ],
+ "count": 1,
+ "grid": {
+  "band": [
+   0.989,
+   1.023
+  ],
+  "bins": 35,
+  "cycles": 8000,
+  "device": "cuda",
+  "gap": 2,
+  "pml": 48,
+  "ppw": 40,
+  "precision": "float32",
+  "reference_cycles": 100,
+  "source": {
+   "pulse": "broadband",
+   "time_definition": "wavelength",
+   "wavelength_start": 0.625,
+   "wavelength_stop": 2.0
+  },
+  "z_pml": {
+   "alpha": 0.3,
+   "sigma_scale": 2
+  }
+ },
+ "kind": "spec",
+ "seed": 26121961,
+ "sizes": [
+  8
+ ],
+ "width": 8
+}

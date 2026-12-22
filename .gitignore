@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/structures/
+/rows/
+/out/
+/OUTDIR/
+/S/
+/*.json
+!/base.json
+/*.npz
