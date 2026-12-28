@@ -1,4 +1,4 @@
-"""Finite-size scaling fit of the crystal (Methods, Eq. (3)): <ln g> = sum_k b_k u^k, u = b(delta) ln[c/c_c(delta)] (L/16a)^(1/nu).
+"""Finite-size scaling fit of the crystal (Methods, Eq. (4)): <ln g> = sum_k b_k u^k, u = b(delta) ln[c/c_c(delta)] (L/16a)^(1/nu).
 
     python paper/scaling_fit.py
 

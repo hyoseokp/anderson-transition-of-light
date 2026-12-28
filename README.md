@@ -6,7 +6,7 @@ Preprint, data and code. December 28, 2026, not peer reviewed.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25708649.svg)](https://doi.org/10.5281/zenodo.25708649)
 
-**[Read the preprint with its supplement (PDF, 37 pages)](paper/anderson-transition-dielectric-network.pdf)**
+**[Read the preprint with its supplement (PDF, 36 pages)](paper/anderson-transition-dielectric-network.pdf)**
 
 Rods are removed at random from a silicon diamond network with a complete photonic band gap. Each missing rod binds light at its site, and the overlapping bound states form a defect band inside the gap. Finite-size scaling of full-wave FDTD simulations of 852 cubes, with sides of 8 to 32 lattice constants, shows where localized light in this band begins to conduct.
 
@@ -26,7 +26,7 @@ All results are numerical, for lossless dielectrics.
 
 | path | content |
 |---|---|
-| [`anderson-transition-dielectric-network.pdf`](paper/anderson-transition-dielectric-network.pdf) | article (21 pages) and supplementary material (16 pages) |
+| [`anderson-transition-dielectric-network.pdf`](paper/anderson-transition-dielectric-network.pdf) | article (20 pages) and supplementary material (16 pages) |
 | [`figures/`](paper/figures) | the eight figures as PNG |
 | [`data/`](paper/data) | simulated transmittances, averages and critical concentrations, described in [`data/README.md`](paper/data/README.md) |
 | [`scaling_fit.py`](paper/scaling_fit.py) | the finite-size scaling fit of the crystal |
