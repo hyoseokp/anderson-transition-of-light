@@ -1,6 +1,6 @@
 # Data
 
-Lengths are in units of the lattice constant *a*. The detuning is the relative distance of the frequency from that of a single defect, in percent. Concentrations are the percentage of removed (or replaced) rods. `ln g` is the logarithm of the dimensionless conductance g = 2&pi;(L/&lambda;)<sup>2</sup>T, `se` a standard error. "Maxwell" and "fdtd" in column names both mean the FDTD simulations.
+Lengths are in units of the lattice constant *a*. The detuning is the relative distance of the frequency from the defect mode frequency, in percent. Concentrations are the percentage of removed (or replaced) rods. `ln g` is the logarithm of the dimensionless conductance g = 2&pi;(L/&lambda;)<sup>2</sup>T, `se` a standard error. "Maxwell" and "fdtd" in column names both mean the FDTD simulations.
 
 | file | content | figures |
 |---|---|---|
@@ -13,11 +13,11 @@ Lengths are in units of the lattice constant *a*. The detuning is the relative d
 | `coupling_two_vacancies.csv` | coupling of two vacancies against their separation | S1 |
 | `positions_edges.csv` | mobility edges while a fraction p of the vacancies is moved from a periodic array to random sites | 5 |
 | `size_of_bound_state.csv` | cubes with rods of index 1, 1.5, 2 and 2.5 (`value`) at the same sites | 5 |
-| `spread_of_frequencies.csv` | cubes with a spread of the bare frequencies (`value`, in percent) | 5 |
+| `spread_of_frequencies.csv` | cubes with a spread of the defect mode frequencies (`value`, in percent) | 5 |
 | `networks_ln_g.csv` | averages for the five networks | 7 |
 | `networks_ln_g_double_time.csv` | the same with twice the simulated time | 7 |
 | `networks_density_of_states.csv` | density of states of the five networks | 6 |
-| `networks_vacancy_levels.csv` | distribution of the levels of single vacancies | 6 |
+| `networks_vacancy_levels.csv` | distribution of the defect mode frequencies | 6 |
 | `tio2_ln_g.csv`, `tio2_critical_concentration.csv` | rods of index 2.35, FDTD and model | supplement |
 
 In the files `networks_*`, `stage` names the network: `q00` is the crystal, `b75`, `b50` and `b25` are the intermediate networks with a {111} Bragg intensity of 0.76, 0.51 and 0.27 of the crystal, and `am` is the amorphous network. `clipped_share` is the share of transmittances at the numerical floor.

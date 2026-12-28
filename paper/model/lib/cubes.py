@@ -2,7 +2,7 @@
 
     python lib/cubes.py L C COUNT --out FILE.npz [--first 0] [--detunings=-0.4,0.2,...] [--model full]
 
-L: side in units of a, C: concentration in percent, detunings in percent of the vacancy frequency (steps of 0.1).
+L: side in units of a, C: concentration in percent, detunings in percent of the defect mode frequency (steps of 0.1).
 Models: full (that of the article), noshift (all vacancies at the level of a single one), nothree (without the terms of a third vacancy),
 iso (couplings +-V0 exp(-r/xi) with the sign of the true ones), exp (-V0 exp(-r/xi) for all). Cubes of up to 900 vacancies are solved
 densely, larger ones by block elimination on the CPU. The random numbers of cube i have the seed [11, L, i, 1000 C]."""

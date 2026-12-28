@@ -14,7 +14,7 @@ Rods are removed at random from a silicon diamond network with a complete photon
 
 ## Results
 
-- **The transition.** The critical concentration of missing rods depends on frequency and has the shape of a V. It is about 1% at 0.2% from the frequency of a single vacancy and 2.3% at 1.2% from it. One scaling curve describes all sizes, concentrations and frequencies, with an exponent of 1.51.
+- **The transition.** The critical concentration of missing rods depends on frequency and has the shape of a V. It is about 1% at 0.2% from the defect mode frequency and 2.3% at 1.2% from it. One scaling curve describes all sizes, concentrations and frequencies, with an exponent of 1.51.
 - **Its position follows from one missing rod.** The field of a single vacancy determines all couplings between vacancies. A model built from this field gives the critical concentrations within 5% of the simulations.
 - **What decides.** Light conducts when the coupling between neighboring bound states exceeds their frequency difference. The transition can therefore also be crossed by changing the positions of the defects, the size of the bound states, the spread of their frequencies, or the disorder of the network from crystal to amorphous.
 
