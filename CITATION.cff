@@ -1,26 +1,33 @@
 cff-version: 1.2.0
-message: If you use this code or these data, please cite the article and this archive.
+message: If you use this code or these data, please cite the preprint.
 type: software
-title: "Three-dimensional Anderson transition of light in a doped photonic crystal: code and figure data"
+title: "Anderson transition of light in a three-dimensional dielectric network: preprint, data and code"
 authors:
   - family-names: Park
     given-names: Hyoseok
     affiliation: Department of Physics, Chungnam National University
-  - family-names: Park
-    given-names: Yeonsang
-    affiliation: Department of Physics, Chungnam National University
-version: 1.1.0
-date-released: 2026-12-23
-doi: 10.5281/zenodo.25532920
+version: 2.0.0
+date-released: 2026-12-28
+doi: 10.5281/zenodo.25708649
 repository-code: https://github.com/hyoseokp/anderson-transition-of-light
 license: MIT
+preferred-citation:
+  type: article
+  title: "Anderson transition of light in a three-dimensional dielectric network"
+  authors:
+    - family-names: Park
+      given-names: Hyoseok
+      affiliation: Department of Physics, Chungnam National University
+  year: 2026
+  doi: 10.5281/zenodo.25708649
+  notes: Preprint
 references:
-  - type: unpublished
-    title: "Three-dimensional Anderson transition of light in a doped photonic crystal"
+  - type: software
+    title: "Three-dimensional Anderson transition of light in a doped photonic crystal: code and figure data"
+    version: 1.1.0
+    doi: 10.5281/zenodo.25532920
     authors:
       - family-names: Park
         given-names: Hyoseok
       - family-names: Park
         given-names: Yeonsang
-    year: 2026
-    notes: Manuscript

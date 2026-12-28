@@ -8,3 +8,6 @@ __pycache__/
 /*.json
 !/base.json
 /*.npz
+paper/model/out/
+/switch
+!/paper/**/*.npz
