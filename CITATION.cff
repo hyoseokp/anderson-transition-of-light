@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: If you use this code or these data, please cite the preprint.
 type: software
-title: "Anderson transition of light in a three-dimensional dielectric network: preprint, data and code"
+title: "Anderson transition of light in three-dimensional dielectrics: preprint, data and code"
 authors:
   - family-names: Park
     given-names: Hyoseok
@@ -13,7 +13,7 @@ repository-code: https://github.com/hyoseokp/anderson-transition-of-light
 license: MIT
 preferred-citation:
   type: article
-  title: "Anderson transition of light in a three-dimensional dielectric network"
+  title: "Anderson transition of light in three-dimensional dielectrics"
   authors:
     - family-names: Park
       given-names: Hyoseok
