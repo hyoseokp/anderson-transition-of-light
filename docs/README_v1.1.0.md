@@ -1,4 +1,4 @@
-> This is the README of version 1.1.0 (December 23, 2026), for the earlier manuscript "Three-dimensional Anderson transition of light in a doped photonic crystal". Its critical concentration and exponent, averages over a frequency window, are superseded by the preprint in [`paper/`](../paper).
+> This is the README of version 1.1.0 (December 23, 2026), for the earlier manuscript "Three-dimensional Anderson transition of light in a doped photonic crystal". Its critical concentration and exponent, averages over a frequency window, are superseded by the results in [`paper/`](../paper).
 
 # Three-dimensional Anderson transition of light in a doped photonic crystal
 
