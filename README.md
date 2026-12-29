@@ -1,8 +1,14 @@
 # Anderson transition of light in three-dimensional dielectrics
 
-Data and code for the article of this title, which is in preparation.
+Hyoseok Park<sup>1</sup>, Myungjae Lee<sup>2,*</sup>, and Yeonsang Park<sup>1,*</sup>
 
-Maintained by Hyoseok Park, Department of Physics, Chungnam National University, Daejeon, Republic of Korea
+<sup>1</sup> Department of Physics, Chungnam National University, Daejeon, Republic of Korea<br>
+<sup>2</sup> Department of Materials Science and Engineering, Seoul National University, Seoul, Republic of Korea<br>
+<sup>*</sup> Corresponding authors
+
+Preprint, data and code. December 2026, not peer reviewed.
+
+**[Read the preprint with its supplement (PDF, 33 pages)](paper/anderson-transition-dielectric-network.pdf)**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25708649.svg)](https://doi.org/10.5281/zenodo.25708649)
 
@@ -26,6 +32,7 @@ All results are numerical, for lossless dielectrics.
 
 | path | content |
 |---|---|
+| [`anderson-transition-dielectric-network.pdf`](paper/anderson-transition-dielectric-network.pdf) | article (23 pages) and supplementary information (10 pages) |
 | [`figures/`](paper/figures) | the six figures as PNG |
 | [`data/`](paper/data) | simulated transmittances, averages, critical concentrations and the data behind the figures, described in [`data/README.md`](paper/data/README.md) |
 | [`scaling_fit.py`](paper/scaling_fit.py) | the finite-size scaling fit of the crystal |
@@ -58,7 +65,19 @@ The FDTD simulations use [TorchFDTD](https://github.com/hyoseokp/TorchFDTD) and 
 
 ## Citation
 
-If you use the data, please cite the dataset:
+The preprint:
+
+```bibtex
+@misc{park2026anderson,
+  author = {Park, Hyoseok and Lee, Myungjae and Park, Yeonsang},
+  title  = {{Anderson} transition of light in three-dimensional dielectrics},
+  note   = {Preprint},
+  year   = {2026},
+  url    = {https://github.com/hyoseokp/anderson-transition-of-light}
+}
+```
+
+The dataset on Zenodo:
 
 ```bibtex
 @misc{park2026data,

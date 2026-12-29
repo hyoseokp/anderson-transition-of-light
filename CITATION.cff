@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: If you use this code or these data, please cite the dataset.
+message: If you use this code or these data, please cite the preprint and the dataset.
 type: software
 title: "Anderson transition of light in three-dimensional dielectrics: data and code"
 authors:
@@ -11,17 +11,32 @@ date-released: 2026-12-28
 repository-code: https://github.com/hyoseokp/anderson-transition-of-light
 license: MIT
 preferred-citation:
-  type: data
-  title: 'Data for "Anderson transition of light in three-dimensional dielectrics"'
+  type: article
+  title: "Anderson transition of light in three-dimensional dielectrics"
   authors:
     - family-names: Park
       given-names: Hyoseok
       affiliation: Department of Physics, Chungnam National University
+    - family-names: Lee
+      given-names: Myungjae
+      affiliation: Department of Materials Science and Engineering, Seoul National University
+    - family-names: Park
+      given-names: Yeonsang
+      affiliation: Department of Physics, Chungnam National University
   year: 2026
-  doi: 10.5281/zenodo.25708649
-  publisher:
-    name: Zenodo
+  url: https://github.com/hyoseokp/anderson-transition-of-light
+  notes: Preprint
 references:
+  - type: data
+    title: 'Data for "Anderson transition of light in three-dimensional dielectrics"'
+    authors:
+      - family-names: Park
+        given-names: Hyoseok
+        affiliation: Department of Physics, Chungnam National University
+    year: 2026
+    doi: 10.5281/zenodo.25708649
+    publisher:
+      name: Zenodo
   - type: software
     title: "Three-dimensional Anderson transition of light in a doped photonic crystal: code and figure data"
     version: 1.1.0
