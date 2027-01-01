@@ -6,8 +6,8 @@ authors:
   - family-names: Park
     given-names: Hyoseok
     affiliation: Department of Physics, Chungnam National University
-version: 2.0.0
-date-released: 2026-12-28
+version: 2.1.0
+date-released: 2027-01-02
 repository-code: https://github.com/hyoseokp/anderson-transition-of-light
 license: MIT
 preferred-citation:
@@ -23,7 +23,7 @@ preferred-citation:
     - family-names: Park
       given-names: Yeonsang
       affiliation: Department of Physics, Chungnam National University
-  year: 2026
+  year: 2027
   url: https://github.com/hyoseokp/anderson-transition-of-light
   notes: Preprint
 references:
@@ -33,8 +33,8 @@ references:
       - family-names: Park
         given-names: Hyoseok
         affiliation: Department of Physics, Chungnam National University
-    year: 2026
-    doi: 10.5281/zenodo.25708649
+    year: 2027
+    doi: 10.5281/zenodo.25873830
     publisher:
       name: Zenodo
   - type: software
