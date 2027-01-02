@@ -36,6 +36,6 @@ Lengths are in units of the lattice constant *a*. The detuning is the relative d
 
 \* Values read from the vector graphics of the figure, not from the original output of the calculation.
 
-The data of Section 2.7, Fig. 6, Figs. S10 to S12 and Table S9 are in [`interference/`](interference). The structures of Fig. 5(a) are in `../networks/networks_16a.npz`. Figure 7 is a sketch. Data of Figs. 1(a), 1(b), S5, S6, S8(a) to S8(c), S9(b) and S13 are not included.
+The data of Section 2.7, Fig. 6, Figs. S10 to S12 and Table S9 are in [`interference/`](interference). The structures of Fig. 5(a) are in `../networks/networks_16a.npz`. Figures 7 and S14 are sketches. The FDTD slopes of Fig. S15(b) follow from `scaling_points.csv`. Data of Figs. 1(a), 1(b), S5, S6, S8(a) to S8(c), S9(b) and S13 are not included.
 
 In the files `networks_*`, `stage` names the network: `q00` is the crystal, `b75`, `b50` and `b25` are the intermediate networks with a {111} Bragg intensity of 0.76, 0.51 and 0.27 of the crystal, and `am` is the amorphous network. `clipped_share` is the share of transmittances at the numerical floor. `run_length` is 1 for the shorter and 2 for the doubled simulated time. The figure uses the doubled time wherever it was simulated.

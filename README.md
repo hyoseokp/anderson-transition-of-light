@@ -8,7 +8,7 @@ Hyoseok Park<sup>1</sup>, Myungjae Lee<sup>2,*</sup>, and Yeonsang Park<sup>1,*<
 
 Preprint, data and code. January 2027, not peer reviewed.
 
-**[Read the preprint with its supplement (PDF, 39 pages)](paper/anderson-transition-dielectric-network.pdf)**
+**[Read the preprint with its supplement (PDF, 42 pages)](paper/anderson-transition-dielectric-network.pdf)**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25873830.svg)](https://doi.org/10.5281/zenodo.25873830)
 
@@ -22,8 +22,8 @@ What sets the boundary between conduction and localization of light? Rods are re
 
 - **Localization phase diagram.** The critical concentration of vacancies is about 1% at 0.2% from the resonance frequency of a single vacancy and 2.3% at 1.2% from it. Two mobility edges enclose the frequencies that conduct and move apart as the concentration increases.
 - **It follows from one vacancy.** The coupled-defect model, built from the field of one vacancy, agrees well with the critical concentrations of the FDTD simulations at all 16 frequencies.
-- **Other ways to cross it.** With the number of defects held fixed, the transition is also driven by the arrangement of the defects, the spatial extent of the bound modes, the spread of their resonance frequencies, or the degree of order in the network. What decides is the competition between coupling and frequency mismatch among neighboring modes.
-- **Interference takes part.** At 1.25% of vacancies, breaking time-reversal symmetry in the FDTD simulations widens the conducting interval by a factor of about 1.5.
+- **Other ways to cross it.** With the number of defects held fixed, the transition is also driven by the arrangement of the defects, the spatial extent of the bound modes, the spread of their resonance frequencies, or the degree of order in the network. The coupling and the frequency mismatch of neighboring modes largely set where the transition occurs.
+- **Interference localizes the light.** At 1.25% of vacancies, breaking time-reversal symmetry in the FDTD simulations widens the conducting interval by a factor of about 1.5. Adding dephasing to the coupled-defect model makes localized light conduct.
 
 ![Finite-size scaling and the map of the transition](paper/figures/fig2.png)
 
@@ -33,7 +33,7 @@ All results are numerical, for lossless dielectrics.
 
 | path | content |
 |---|---|
-| [`anderson-transition-dielectric-network.pdf`](paper/anderson-transition-dielectric-network.pdf) | article (26 pages) and supplementary information (13 pages) |
+| [`anderson-transition-dielectric-network.pdf`](paper/anderson-transition-dielectric-network.pdf) | article (27 pages) and supplementary information (15 pages) |
 | [`figures/`](paper/figures) | the seven figures as PNG |
 | [`data/`](paper/data) | simulated transmittances, averages, critical concentrations and the data behind the figures, described in [`data/README.md`](paper/data/README.md); the calculations with broken time-reversal symmetry and with dephasing are in [`data/interference/`](paper/data/interference) |
 | [`scaling_fit.py`](paper/scaling_fit.py) | the finite-size scaling fit of the crystal |
